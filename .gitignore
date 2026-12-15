@@ -1,0 +1,163 @@
+# CODES-PLATFORM root ignore rules
+# This is the only .gitignore file for the repository.
+
+# Dependencies
+**/node_modules/
+**/.pnp/
+**/.pnp.*
+**/.yarn/*
+!**/.yarn/patches/
+!**/.yarn/plugins/
+!**/.yarn/releases/
+!**/.yarn/versions/
+
+# Next.js and framework build output
+**/.next/
+**/out/
+**/.vercel/
+
+# Compiled output and generated build artifacts
+**/dist/
+**/build/
+**/.cache/
+**/.parcel-cache/
+**/.turbo/
+**/.vite/
+**/.eslintcache
+**/.stylelintcache
+
+# Test output
+**/coverage/
+**/.nyc_output/
+
+# TypeScript build cache
+**/*.tsbuildinfo
+
+# Environment files
+# Ignore all actual environment files
+**/.env
+**/.env.*
+
+# Keep safe example templates
+!**/.env.example
+
+# Logs
+**/logs/
+**/*.log
+**/npm-debug.log*
+**/pnpm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/lerna-debug.log*
+**/.pnpm-debug.log*
+
+# Temporary/runtime files
+**/.temp/
+**/.tmp/
+**/tmp/
+**/temp/
+**/pids/
+**/*.pid
+**/*.pid.lock
+**/*.seed
+**/report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# IDE/editor files
+**/.idea/
+**/.vscode/
+**/.settings/
+**/.project
+**/.classpath
+**/*.sublime-workspace
+**/*.sublime-project
+**/*.code-workspace
+**/*.iml
+
+# OS-generated files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+**/Thumbs.db
+Desktop.ini
+**/Desktop.ini
+$RECYCLE.BIN/
+**/$RECYCLE.BIN/
+ehthumbs.db
+**/ehthumbs.db
+*.lnk
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Sensitive/private key files
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated Next.js declaration
+**/next-env.d.ts
+
+# Generated Prisma skill synchronization files
+/backend/.agents/
+/backend/skills-lock.json
+
+# Local database backups and archive artifacts
+# Prisma migrations are deliberately kept and are not matched by these rules.
+/backend/*.sql
+/backend/*.dump
+/backend/*.backup
+/backend/*.bak
+*.zip
+*.tar
+*.tgz
+*.gz
+
+# Explicitly retain project source and required configuration.
+!backend/package.json
+!backend/package-lock.json
+!backend/tsconfig.json
+!backend/tsconfig.build.json
+!backend/nest-cli.json
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/tsconfig.json
+!frontend/next.config.ts
+!backend/prisma/schema.prisma
+!backend/prisma/migrations/**
+!backend/src/**
+!frontend/app/**
+!frontend/components/**
+!frontend/public/**
+!README.md
+!backend/README.md
+!frontend/README.md
+
+# Prisma 7 is configured to emit its client into backend/src/generated/prisma.
+# Those files are required source imports in this project and are not ignored.
+!backend/src/generated/prisma/**
+
+
+
+# Old duplicate Prisma generated folder
+/backend/generated/
+
+# AI editor-specific configuration and generated skills
+/backend/.claude/
+/backend/.cursor/
+/backend/.devin/
+/backend/.windsurf/
+
+
+# Temporary database diagnostic and repair scripts
+/backend/backup-orders-check.mjs
+/backend/check-db-connection.mjs
+/backend/check-orders.mjs
+/backend/create-db-backup.mjs
+/backend/repair-orders.mjs
+/backend/verify-orders.mjs
+
+# Auto-generated Next.js agent instructions
+/frontend/AGENTS.md
